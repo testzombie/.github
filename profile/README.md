@@ -1,5 +1,3 @@
-# .github
-
 <h1 align="center">TestZombie AI</h1>
 
 <p align="center">
