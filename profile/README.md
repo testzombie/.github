@@ -13,7 +13,7 @@
   <a href="https://testzombie.ai">
     <img src="https://img.shields.io/badge/Website-testzombie.ai-8A2BE2?style=for-the-badge" alt="TestZombie AI - keep your tests alive">
   </a>
-  <a href="https://github.com/TestZombieAI">
+  <a href="https://github.com/testzombie">
     <img src="https://img.shields.io/badge/GitHub-Examples-181717?style=for-the-badge&logo=github" alt="GitHub">
   </a>
 </p>
