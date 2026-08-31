@@ -1,9 +1,5 @@
 # .github
 
-<p align="center">
-  <img src="https://testzombie.ai/favicon.ico" width="96" alt="TestZombie AI Logo">
-</p>
-
 <h1 align="center">TestZombie AI</h1>
 
 <p align="center">
