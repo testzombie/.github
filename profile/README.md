@@ -94,6 +94,7 @@ One healing approach across your UI automation stack:
 | 🌐 Web | Selenium |
 | 🤖 Android | Appium |
 | 🍎 iOS | Appium |
+| 🌐 Web | Playwright |
 
 ---
 
